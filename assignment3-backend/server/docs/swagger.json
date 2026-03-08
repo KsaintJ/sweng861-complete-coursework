@@ -1,0 +1,48 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+      "title": "News Articles API",
+      "version": "1.0.0",
+      "description": "API for managing news articles with CRUD operations"
+    },
+    "paths": {
+      "/api/articles": {
+        "get": {
+          "summary": "Get all articles",
+          "responses": {
+            "200": {
+              "description": "List of all articles"
+            }
+          }
+        },
+        "post": {
+          "summary": "Create a new article",
+          "responses": {
+            "201": {
+              "description": "Article created successfully"
+            }
+          }
+        }
+      },
+      "/api/news/test": {
+        "get": {
+          "summary": "Test News API connection",
+          "responses": {
+            "200": {
+              "description": "Articles from News API"
+            }
+          }
+        }
+      },
+      "/api/news/save": {
+        "post": {
+          "summary": "Save articles from News API to database",
+          "responses": {
+            "200": {
+              "description": "Articles saved successfully"
+            }
+          }
+        }
+      }
+    }
+  }
